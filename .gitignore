@@ -1,0 +1,9 @@
+# Archivos que NO se suben a GitHub (el repositorio es público)
+
+# Borradores y notas internas: mencionan clientes y nombres
+contenido.md
+investigacion-landing.md
+Archive/
+
+# Basura de macOS
+.DS_Store
